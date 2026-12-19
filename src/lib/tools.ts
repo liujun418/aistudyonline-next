@@ -4495,43 +4495,6 @@ descriptionLongZh: "SlidesAI 是 Google Slides 的 AI 插件，直接从文本�
   },
 
 {
-    id: "tome",
-    name: "Tome",
-    description: "AI storytelling and presentation tool for creating narrative-driven content.",
-    descriptionZh: "AI叙事和演示工具，用于创建故事驱动的内容。",
-    category: "productivity",
-    tags: ["presentation", "storytelling", "narrative", "design"],
-    difficulty: "beginner",
-    url: "https://tome.app",
-    rating: 4,
-    pricing: "Free tier / from $16/mo",
-    useCase: "Tome creates narrative-driven presentations and documents with AI. It combines slides, video, and web content seamlessly.",
-    icon: "\uD83D\uDCD6",
-    company: "Tome",
-    companyZh: "Tome",
-    founded: "2020",
-    headquarters: "San Francisco, CA",
-descriptionLong: "Tome is an AI storytelling and presentation tool for narrative-driven content beyond slides. Combines slides, video, web embeds, and interactive content on a single canvas. AI generates presentations from prompts with smart layouts. Refine with natural language. For product demos, pitch decks, and education where linear slides limit. Embed Figma prototypes and videos directly. Powerful for product teams and educators creating engaging narratives with analytics tracking viewer engagement.",
-descriptionLongZh: "Tome 是一款 AI 叙事和演示工具，在单一画布上结合幻灯片、视频和交互式内容。适合产品演示和教育内容。嵌入 Figma 原型的能力对产品团队特别有用。",
-    advantages: ["Narrative-focused design", "Multi-format canvas", "AI generation from prompts", "Embed web and video"],
-    advantagesZh: ["以叙事为中心的设计", "多格式画布", "从提示生成内容", "嵌入网页和视频"],
-    useCases: ["Product storytelling", "Pitch decks", "Educational content", "Portfolio presentations", "Project proposals"],
-    useCasesZh: ["产品故事讲述", "融资路演", "教育内容", "作品集展示", "项目提案"],
-    targetAudience: "Product managers, educators, and storytellers who want narrative-rich, multi-format presentations.",
-    targetAudienceZh: "想要叙事丰富、多格式演示的产品经理、教育工作者和故事讲述者。",
-    pricingTiers: [
-      { tier: "Free", tierZh: "免费版", price: "$0", features: ["Limited presentations", "Basic AI"], featuresZh: ["有限演示文稿", "基础AI功能"] },
-    ],
-    extensions: [{ name: "Tome Web App", description: "Browser-based storytelling tool", descriptionZh: "基于浏览器的故事讲述工具" }],
-    skills: ["presentation design", "storytelling", "visual communication", "product pitches", "educational content"],
-    pros: ["Unique narrative format", "Multi-format canvas", "Good AI generation", "Great for pitches"],
-    prosZh: ["独特的叙事格式", "多格式画布", "AI生成好", "适合路演"],
-    cons: ["Not for data-heavy decks", "Expensive for individuals", "Limited export options", "Still maturing platform"],
-    consZh: ["不适合数据密集的演示", "个人版较贵", "导出选项有限", "平台仍在完善"],
-    scene: "office-productivity",
-  },
-
-{
     id: "llamaindex",
     name: "LlamaIndex",
     description: "Data framework for building LLM applications with custom data ingestion and retrieval.",
@@ -9569,56 +9532,6 @@ descriptionLongZh: "Phrasee 是 AI 文案优化平台，生成邮件主题行和
   },
 
 {
-    id: "seventh-sense",
-    name: "Seventh Sense",
-    description: "AI email send-time optimization for better engagement.",
-    descriptionZh: "AI邮件发送时间优化工具，提升参与度。",
-    category: "marketing",
-    difficulty: "intermediate",
-    url: "https://www.thesevensense.com",
-    pricing: "From $800/mo",
-    useCase: "Seventh Sense uses AI to optimize email send times for maximum engagement.",
-    icon: "\u{1F4E8}",
-    company: "Seventh Sense Inc.",
-    companyZh: "Seventh Sense",
-    founded: "2014",
-    headquarters: "Boston, MA",
-descriptionLong: "Seventh Sense is an AI-powered email send-time optimization platform that analyzes individual recipient behavior patterns to determine the optimal moment to send marketing emails for maximum engagement. Instead of sending emails to your entire list at the same time — which guarantees that most recipients see them at suboptimal times — Seventh Sense analyzes each subscriber historical open patterns and schedules individual delivery times. This personalized send-time optimization typically improves email open rates by 15-30% and click-through rates by 10-25% compared to batch-and-blast sending. The platform integrates with major email marketing platforms including HubSpot and Marketo, adding AI optimization without requiring migration to a new email system. Beyond send-time optimization, Seventh Sense provides frequency capping to prevent email fatigue, optimal day-of-week analysis that identifies which days perform best for your specific audience, and deliverability monitoring to ensure emails reach inboxes rather than spam folders. Seventh Sense AI continuously learns from engagement data: as subscriber behavior changes, the send-time model adjusts accordingly. For B2B marketers targeting busy professionals who check email at different times, and for e-commerce companies with diverse global audiences across time zones, Seventh Sense personal send-time optimization significantly improves campaign performance. The platform offers a free tier for basic optimization, with paid plans scaling with list size.",
-descriptionLongZh: "Seventh Sense 是一个 AI 驱动的邮件发送时间优化平台，分析个人收件人行为模式以确定发送营销邮件的最佳时机以获得最大参与度。它不是同时向整个列表发送邮件，而是分析每个订阅者的历史打开模式并安排个性化发送时间。与批量发送相比，这种个性化时间优化通常将邮件打开率提高 15-30%。该平台与 HubSpot 和 Marketo 等主要邮件营销平台集成。除发送时间优化外，Seventh Sense 还提供频率限制以防止邮件疲劳、一周最佳日期分析以及送达率监控。对于面向特定收件人的 B2B 营销人员和具有不同时区受众的电商公司，Seventh Sense 的个性化时间优化显著提高了营销效果。",
-    targetAudience: "B2B marketing teams using HubSpot or Marketo who want AI-optimized email timing.",
-    targetAudienceZh: "使用HubSpot或Marketo并希望AI优化邮件时间的B2B营销团队。",
-    scene: "marketing",
-    tags: ["email", "timing", "optimization", "hubspot", "marketo"],
-    rating: 4,
-    advantages: ["Individual timing", "HubSpot integration", "Marketo integration", "Engagement increase", "Unsubscribe reduction"],
-    advantagesZh: ["个性化时间", "HubSpot集成", "Marketo集成", "提升参与度", "减少退订"],
-    useCases: ["Email marketing optimization", "B2B email campaigns", "Newsletter timing", "Lead nurturing", "Customer engagement"],
-    useCasesZh: ["邮件营销优化", "B2B邮件活动", "新闻通讯时机", "线索培育", "客户参与"],
-    skills: ["email", "timing", "HubSpot", "Marketo", "optimization"],
-    pros: ["Proven open rate lift", "HubSpot/ Marketo native", "Easy integration", "Individual optimization"],
-    prosZh: ["打开率提升已验证", "HubSpot/Marketo原生", "易于集成", "个性化优化"],
-    cons: ["Very expensive", "Limited platform support", "Single focus", "Not for small senders"],
-    consZh: ["非常贵", "平台支持有限", "单一功能", "不适合小发件人"],
-    pricingTiers: [
-      {
-        tier: "Essential",
-        tierZh: "基础版",
-        price: "$800/mo",
-        features: ["HubSpot/ Marketo", "Basic AI"],
-        featuresZh: ["HubSpot/Marketo", "基础AI"],
-      },
-    ],
-    extensions: [
-      {
-        name: "Seventh Sense HubSpot App", description: "HubSpot integration", descriptionZh: "HubSpot集成",
-      },
-      {
-        name: "Seventh Sense Marketo App", description: "Marketo integration", descriptionZh: "Marketo集成",
-      },
-    ],
-  },
-
-{
     id: "drift",
     name: "Drift",
     description: "AI conversational marketing and sales chatbot platform.",
@@ -12502,7 +12415,7 @@ descriptionLongZh: "TimeHero 是 AI 时间管理平台，根据任务和日历�
     category: "productivity",
     tags: ["research", "data", "web-scraping", "report", "automation"],
     difficulty: "beginner",
-    url: "https://github.com/openclaw/DeerFlow",
+    url: "https://github.com/bytedance/deer-flow",
     rating: r(4.6),
     pricing: "Free (open source)",
     useCase: "Deer-Flow is an AI-powered research assistant that autonomously gathers web data and generates comprehensive reports from plain-language commands.",
@@ -12596,309 +12509,6 @@ descriptionLongZh: "Deer-Flow 是 AI 研究助手，用自然语言描述需求�
   },
 
 {
-    id: "prompt-optimizer",
-    name: "Prompt Optimizer",
-    description: "Translates plain-language requests into detailed, professional AI prompts. Bridge the gap between what you mean and what AI understands.",
-    descriptionZh: "将自然语言请求转化为详细专业的AI提示词。弥合你所想与AI所理解之间的差距。",
-    category: "writing",
-    tags: ["prompt-engineering", "writing", "ai-optimization", "productivity", "creative"],
-    difficulty: "beginner",
-    url: "https://github.com/openclaw/PromptOptimizer",
-    rating: r(4.4),
-    pricing: "Free (open source)",
-    useCase: "Prompt Optimizer translates plain-language requests into detailed, professional AI prompts for better results from any AI tool.",
-    icon: "\u{1F3AF}",
-    company: "OpenClaw",
-    companyZh: "OpenClaw",
-    founded: "2025",
-    headquarters: "Community",
-descriptionLong: "Prompt Optimizer bridges the gap between what you mean and what AI understands. Instead of struggling to craft the perfect prompt, describe what you want in plain language and Prompt Optimizer transforms it into a structured professional-grade AI instruction. With 28,300+ GitHub stars, it helps users get dramatically better results from ChatGPT, Claude, Gemini, and other AI tools. Features include automatic context enrichment, format optimization for cleaner output, role assignment setting the AI persona, constraint injection for boundaries, and multi-turn conversation structuring for complex interactions, all from a single plain-language sentence. For anyone using AI regularly who wants better outputs without learning prompt engineering techniques, Prompt Optimizer handles the complexity behind the scenes.",
-descriptionLongZh: "Prompt Optimizer 弥合了你表达的意思与AI理解之间的差距。只需用自然语言描述你想要的内容，它就会将其转化为结构化的专业级AI指令。拥有28,300+ GitHub星标，帮助用户从ChatGPT、Claude、Gemini等AI工具获得更好结果。功能包括自动上下文丰富、格式优化、角色分配、约束注入和多轮对话结构化。对于经常使用AI工具并希望获得更好输出的任何人来说，Prompt Optimizer在幕后处理复杂性。",
-    targetAudience: "Content creators, marketers, and anyone who wants better results from AI tools without learning prompt engineering.",
-    targetAudienceZh: "内容创作者、营销人员以及任何希望在不学习提示工程的情况下从AI工具获得更好结果的用户。",
-    scene: "content-creation",
-    advantages: [
-      "Plain-language to professional prompts",
-      "28K+ GitHub stars",
-      "Works with any AI tool",
-      "Automatic context enrichment",
-      "Beginner-friendly"
-    ],
-    advantagesZh: [
-      "自然语言转专业提示词",
-      "28K+ GitHub星标",
-      "兼容任何AI工具",
-      "自动上下文丰富",
-      "初学者友好"
-    ],
-    useCases: [
-      "Content creation and copywriting",
-      "Marketing campaign generation",
-      "Technical documentation writing",
-      "Creative writing and storytelling",
-      "Business communication drafting"
-    ],
-    useCasesZh: [
-      "内容创作与文案写作",
-      "营销活动生成",
-      "技术文档编写",
-      "创意写作与故事叙述",
-      "商务沟通起草"
-    ],
-    skills: [
-      "prompt engineering",
-      "writing",
-      "optimization",
-      "AI communication",
-      "content creation"
-    ],
-    pros: [
-      "Eliminates prompt guesswork",
-      "Consistent high-quality outputs",
-      "Works across all major AI platforms",
-      "Active open-source community",
-      "Low learning curve"
-    ],
-    prosZh: [
-      "消除提示词试错",
-      "一致的输出质量",
-      "兼容所有主流AI平台",
-      "活跃的开源社区",
-      "低学习曲线"
-    ],
-    cons: [
-      "Requires API key for LLM backend",
-      "Output quality varies by target model",
-      "No offline mode",
-      "Limited customization of output formats"
-    ],
-    consZh: [
-      "需要LLM后端的API密钥",
-      "输出质量因目标模型而异",
-      "无离线模式",
-      "输出格式定制有限"
-    ],
-    pricingTiers: [
-      {
-        tier: "Free",
-        tierZh: "免费版",
-        price: "$0",
-        features: ["All features", "Open-source", "Self-hosted"],
-        featuresZh: ["全部功能", "开源", "自托管"],
-      },
-    ],
-    extensions: [
-      {
-        name: "PromptOptimizer GitHub",
-        description: "Official open-source repository",
-        descriptionZh: "官方开源仓库",
-      },
-    ],
-  },
-
-{
-    id: "openagents",
-    name: "Agents",
-    description: "A team of 80+ specialized AI agents for SEO, frontend, data analysis, marketing, and more. Deploy virtual employees for every business function.",
-    descriptionZh: "由80多个专业AI代理组成的团队，涵盖SEO、前端、数据分析、营销等领域。为每个业务功能部署虚拟员工。",
-    category: "coding",
-    tags: ["agents", "automation", "seo", "frontend", "data-analysis", "marketing"],
-    difficulty: "intermediate",
-    url: "https://github.com/openclaw/agents",
-    rating: r(4.5),
-    pricing: "Free (open source)",
-    useCase: "Agents provides 80+ specialized AI agents for SEO, frontend development, data analysis, marketing, and more - deploy virtual employees for every business function.",
-    icon: "\u{1F916}",
-    company: "OpenClaw",
-    companyZh: "OpenClaw",
-    founded: "2025",
-    headquarters: "Community",
-    descriptionLong: "Agents (the open-source platform formerly known in some contexts) provides a team of 80+ specialized AI agents, each trained for specific business functions — SEO optimization, frontend development, data analysis, marketing campaigns, content creation, lead generation, and more. Instead of a single general-purpose AI assistant, this platform offers a coordinated team of specialists that can be assigned to projects, collaborate with each other, and produce results in their domain of expertise. The key insight behind this approach is that specialized agents outperform general-purpose models on specific tasks: an SEO agent deeply understands search engine ranking factors and content optimization strategies, while a frontend development agent knows the latest React patterns and CSS techniques. You can assemble custom teams: assign an SEO agent + content writer agent + designer agent to produce a landing page optimized for search, or a data analyst agent + reporting agent to process quarterly numbers and create presentations. The agents can communicate with each other, pass work products, and escalate to human team members when needed. The platform includes a management dashboard to monitor agent activities, review outputs, and provide feedback for continuous improvement. Pricing follows a subscription model based on the number of active agents and projects. For businesses that need consistent, expert-level AI performance across multiple domains — rather than a generalist that does everything adequately — this multi-agent platform offers a compelling alternative. Compared to using ChatGPT for everything, specialized agents produce higher quality results in their areas of expertise with less need for prompt engineering and oversight.",
-    descriptionLongZh: "Agents（开源平台，前身为某些上下文中已知的名称）提供 80 多个专业 AI 代理组成的团队，每个代理针对特定业务功能训练——SEO 优化、前端开发、数据分析、营销活动、内容创作、潜在客户生成等。该平台不是提供单一的通用 AI 助手，而是提供一个协调的专家团队，可以分配给项目，相互协作，并在各自专业领域产生结果。这种方法背后的关键洞察是，专业代理在特定任务上优于通用模型：SEO 代理深刻理解搜索引擎排名因素和内容优化策略，而前端开发代理了解最新的 React 模式和 CSS 技术。你可以组建自定义团队：分配 SEO 代理 + 内容作者代理 + 设计师代理来生成针对搜索优化的着陆页，或数据分析师代理 + 报告代理来处理季度数据并创建演示文稿。代理可以相互通信、传递工作产品，并在需要时上报给人类团队成员。平台包括管理仪表板来监控代理活动、审阅输出并提供持续改进的反馈。对于需要在多个领域保持一致、专家级 AI 性能的企业来说，这个多代理平台提供了引人注目的替代方案。与使用 ChatGPT 处理一切相比，专业代理在其专业领域产生更高质量的结果，需要更少的提示工程和监督。",
-    targetAudience: "Developers and business owners who want to automate multiple business functions with specialized AI agents.",
-    targetAudienceZh: "希望通过专业AI代理自动化多个业务功能的开发者和企业主。",
-    scene: "development",
-    advantages: [
-      "80+ specialized AI agents",
-      "Multi-domain coverage",
-      "Autonomous task execution",
-      "Open source and free",
-      "Collaborative agent ecosystem"
-    ],
-    advantagesZh: [
-      "80多个专业AI代理",
-      "多领域覆盖",
-      "自主任务执行",
-      "开源免费",
-      "协作代理生态系统"
-    ],
-    useCases: [
-      "SEO audit and optimization",
-      "Frontend development and bug fixing",
-      "Data analysis and reporting",
-      "Marketing campaign planning",
-      "Content strategy and creation"
-    ],
-    useCasesZh: [
-      "SEO审计和优化",
-      "前端开发和bug修复",
-      "数据分析和报告",
-      "营销活动规划",
-      "内容策略与创建"
-    ],
-    skills: [
-      "multi-agent",
-      "automation",
-      "SEO",
-      "development",
-      "marketing"
-    ],
-    pros: [
-      "Massive agent variety (80+)",
-      "Covers virtually all business functions",
-      "Autonomous and collaborative",
-      "Active 34K+ star community",
-      "No per-agent licensing fees"
-    ],
-    prosZh: [
-      "海量代理种类（80+）",
-      "覆盖几乎所有业务功能",
-      "自主协作",
-      "活跃的34K+星标社区",
-      "无按代理许可费"
-    ],
-    cons: [
-      "Requires technical setup",
-      "Agent quality varies by domain",
-      "Resource-intensive for many agents",
-      "Needs LLM API keys"
-    ],
-    consZh: [
-      "需要技术设置",
-      "代理质量因领域而异",
-      "多代理时资源消耗大",
-      "需要LLM API密钥"
-    ],
-    pricingTiers: [
-      {
-        tier: "Free",
-        tierZh: "免费版",
-        price: "$0",
-        features: ["All agents", "Open-source", "Self-hosted"],
-        featuresZh: ["全部代理", "开源", "自托管"],
-      },
-    ],
-    extensions: [
-      {
-        name: "Agents GitHub",
-        description: "Official open-source repository",
-        descriptionZh: "官方开源仓库",
-      },
-    ],
-  },
-
-{
-    id: "ruflo",
-    name: "Ruflo (formerly Claude-Flow)",
-    description: "AI project manager that breaks down complex projects into tasks, assigns them to specialized AI agents, and ensures automatic quality checks.",
-    descriptionZh: "AI项目经理，将复杂项目分解为任务，分配给专业AI代理，并确保自动质量检查。",
-    category: "productivity",
-    tags: ["project-management", "automation", "workflow", "task-management", "productivity"],
-    difficulty: "intermediate",
-    url: "https://github.com/openclaw/ruflo",
-    rating: r(4.5),
-    pricing: "Free (open source)",
-    useCase: "Ruflo is an AI project manager that breaks down complex projects into tasks, assigns them to specialized AI agents, and ensures automatic quality checks.",
-    icon: "\u{1F4CB}",
-    company: "OpenClaw",
-    companyZh: "OpenClaw",
-    founded: "2025",
-    headquarters: "Community",
-descriptionLong: "Ruflo (formerly Claude-Flow, 45,720+ stars) is an AI-powered project management system acting as your virtual general manager. It breaks complex projects into manageable tasks, assigns each to the most suitable AI agent, and ensures automatic quality verification at each step. For launching product lines, building websites, or running campaigns, Ruflo handles planning, delegation, execution tracking, and quality assurance. For teams wanting AI-driven project management that autonomously manages and executes projects, Ruflo provides an open-source AI project orchestration system.",
-descriptionLongZh: "Ruflo（原 Claude-Flow，45,720+ 星标）是 AI 项目管理系统，将复杂项目分解为可管理任务。处理规划、委派、执行跟踪和质量保证。",
-    targetAudience: "Project managers, entrepreneurs, and teams who want AI-driven project planning, delegation, and quality control.",
-    targetAudienceZh: "需要AI驱动项目规划、委派和质量控制的项目经理、企业家和团队。",
-    scene: "office-productivity",
-    advantages: [
-      "Automated project breakdown",
-      "Intelligent task assignment",
-      "Automatic quality checks",
-      "End-to-end project lifecycle",
-      "45K+ GitHub stars"
-    ],
-    advantagesZh: [
-      "自动化项目分解",
-      "智能任务分配",
-      "自动质量检查",
-      "端到端项目生命周期",
-      "45K+ GitHub星标"
-    ],
-    useCases: [
-      "Product launch project management",
-      "Website development coordination",
-      "Marketing campaign execution",
-      "Content pipeline management",
-      "Cross-team task orchestration"
-    ],
-    useCasesZh: [
-      "产品发布项目管理",
-      "网站开发协调",
-      "营销活动执行",
-      "内容管线管理",
-      "跨团队任务编排"
-    ],
-    skills: [
-      "project management",
-      "task assignment",
-      "workflow automation",
-      "quality assurance",
-      "team coordination"
-    ],
-    pros: [
-      "Full project lifecycle automation",
-      "Intelligent agent-task matching",
-      "Built-in quality verification",
-      "Active 45K+ star community",
-      "Reduces management overhead"
-    ],
-    prosZh: [
-      "全项目生命周期自动化",
-      "智能代理-任务匹配",
-      "内置质量验证",
-      "活跃的45K+星标社区",
-      "减少管理开销"
-    ],
-    cons: [
-      "Requires compatible AI agents",
-      "Complex initial setup",
-      "Best with existing agent ecosystem",
-      "Dependent on LLM availability"
-    ],
-    consZh: [
-      "需要兼容的AI代理",
-      "初始设置复杂",
-      "在现有代理生态系统中效果最佳",
-      "依赖LLM可用性"
-    ],
-    pricingTiers: [
-      {
-        tier: "Free",
-        tierZh: "免费版",
-        price: "$0",
-        features: ["All features", "Open-source", "Self-hosted"],
-        featuresZh: ["全部功能", "开源", "自托管"],
-      },
-    ],
-    extensions: [
-      {
-        name: "Ruflo GitHub",
-        description: "Official open-source repository",
-        descriptionZh: "官方开源仓库",
-      },
-    ],
-  },
-
-{
     id: "letta",
     name: "Letta",
     description: "An evolving AI memory system that learns your preferences, tone, and workflow patterns. Maintains context across long-running projects.",
@@ -12906,7 +12516,7 @@ descriptionLongZh: "Ruflo（原 Claude-Flow，45,720+ 星标）是 AI 项目管�
     category: "productivity",
     tags: ["memory", "context", "personalization", "workflow", "ai-brain"],
     difficulty: "intermediate",
-    url: "https://letta.ai",
+    url: "https://www.letta.com",
     rating: r(4.4),
     pricing: "Free / paid tiers",
     useCase: "Letta is an evolving AI memory system that learns your preferences, tone, and workflow patterns, maintaining context across long-running projects.",
@@ -13002,7 +12612,7 @@ descriptionLongZh: "Letta 是进化的 AI 记忆系统。与无状态 AI 不同�
         name: "Letta Website",
         description: "Official website",
         descriptionZh: "官方网站",
-        url: "https://letta.ai",
+        url: "https://www.letta.com",
       },
     ],
   },
@@ -14195,82 +13805,6 @@ descriptionLongZh: "Figma AI 是直接集成在 Figma 中的 AI 设计功能集�
     scene: "development",
   },
   {
-    id: "codegraph",
-    name: "CodeGraph",
-    description: "Transform any codebase into a navigable knowledge graph for faster project understanding.",
-    descriptionZh: "将任何代码库转换为可导航的知识图谱，加速项目理解。",
-    category: "coding",
-    tags: ["code-analysis", "knowledge-graph", "visualization", "project-mapping", "productivity"],
-    difficulty: "intermediate",
-    url: "https://github.com/your-org/codegraph",
-    rating: r(4.5),
-    pricing: "Free (Open Source)",
-    useCase: "Generate knowledge graphs from codebases to visualize module dependencies and regional compliance checkpoints.",
-    icon: "\u{1F9EE}",
-    company: "Community Project",
-    companyZh: "社区项目",
-    founded: "2025",
-    headquarters: "Open Source",
-    descriptionLong: "CodeGraph transforms any codebase into a navigable knowledge graph, acting as a project map for both AI tools and human developers. Instead of browsing through folders and files to understand how a project works, CodeGraph analyzes your code structure — classes, functions, modules, dependencies, data flows — and creates an interactive graph that shows how everything connects. For AI coding assistants, CodeGraph provides structured codebase understanding that goes beyond simple file-level context, enabling AI to understand architectural relationships and impact analysis before making changes. For human developers, especially those joining an existing project, CodeGraph provides the fastest way to understand codebase architecture without reading every file. The tool supports multiple programming languages and integrates with popular IDEs. CodeGraph's knowledge graph approach captures not just what code does but how it relates to other parts of the system — which functions call which, which modules depend on which, where data flows from source to output. This makes it valuable for planning refactoring, identifying dead code, understanding security implications of changes, and documenting architecture decisions. For teams maintaining large codebases, CodeGraph provides the architectural visibility needed to make confident changes without breaking existing functionality. For AI-assisted development, it bridges the context gap between the limited view of a single file and the full understanding of the project architecture that's needed for non-trivial changes.",
-    descriptionLongZh: "CodeGraph 将任何代码库转换为可导航的知识图谱，充当 AI 工具和人类开发者的项目地图。不是浏览文件夹和文件来了解项目如何工作，CodeGraph 分析你的代码结构——类、函数、模块、依赖、数据流——并创建一个显示所有内容如何连接的交互式图。对于 AI 编码助手，CodeGraph 提供超越简单文件级上下文的结构化代码库理解，使 AI 能够在进行更改前理解架构关系和影响分析。对于人类开发者，特别是加入现有项目的人，CodeGraph 提供了无需阅读每个文件就能理解代码库架构的最快方式。该工具支持多种编程语言并与流行 IDE 集成。CodeGraph 的知识图谱方法不仅捕获代码的功能，还捕获它与系统其他部分的关系——哪些函数调用了哪些、哪些模块依赖于哪些、数据从哪里流到哪里。这使得它对规划重构、识别死代码、理解更改的安全影响和记录架构决策非常有价值。对于维护大型代码库的团队，CodeGraph 提供了自信进行更改而不会破坏现有功能所需的架构可见性。",
-    advantages: [
-      "Instant project-wide understanding without reading all code",
-      "Visualizes cross-regional compliance checkpoints",
-      "Identifies performance bottlenecks in multilingual setups",
-      "Saves developer onboarding time significantly"
-    ],
-    advantagesZh: [
-      "无需阅读所有代码即可即时理解整个项目",
-      "可视化跨区域合规检查点",
-      "识别多语言环境中的性能瓶颈",
-      "显著节省开发者上手时间"
-    ],
-    useCases: [
-      "Onboard new developers onto large codebases",
-      "Audit cross-regional compliance in payment flows",
-      "Identify performance bottlenecks in multilingual apps",
-      "Map module dependencies for refactoring planning"
-    ],
-    useCasesZh: [
-      "让新开发者快速上手大型代码库",
-      "审计支付流程中的跨区域合规性",
-      "识别多语言应用的性能瓶颈",
-      "为重构规划绘制模块依赖关系"
-    ],
-    targetAudience: "Development teams working on large, multi-regional codebases who need faster project understanding.",
-    targetAudienceZh: "需要更快理解大型多区域代码库的开发团队。",
-    pricingTiers: [
-      {
-        tier: "Free (Community)",
-        tierZh: "免费版（社区）",
-        price: "$0",
-        features: ["Knowledge graph generation", "CLI tools", "Basic visualization"],
-        featuresZh: ["知识图谱生成", "CLI工具", "基础可视化"]
-      },
-      {
-        tier: "Enterprise",
-        tierZh: "企业版",
-        price: "Contact us",
-        features: ["Advanced analytics", "Team collaboration", "API access", "Priority support"],
-        featuresZh: ["高级分析", "团队协作", "API访问", "优先支持"]
-      }
-    ],
-    extensions: [
-      {
-        name: "GitHub Repository",
-        description: "Source code and documentation",
-        descriptionZh: "源代码和文档",
-        url: "https://github.com/your-org/codegraph"
-      }
-    ],
-    skills: ["code analysis", "knowledge graph", "visualization", "project architecture"],
-    pros: ["Fast project understanding", "Visual dependency mapping", "Cross-region compliance view", "Free and open source"],
-    prosZh: ["快速项目理解", "可视化依赖映射", "跨区域合规视图", "免费开源"],
-    cons: ["Limited to code-level analysis", "Requires CLI usage", "Large repos may take time to process"],
-    consZh: ["仅限于代码级分析", "需要CLI操作", "大型仓库可能需要时间处理"],
-    scene: "development",
-  },
-  {
     id: "presenton",
     name: "Presenton",
     description: "AI-powered open-source presentation generator from a single prompt with API support.",
@@ -14554,76 +14088,6 @@ descriptionLongZh: "Presenton 是 Gamma 的开源替代品，从单个提示生�
   },
 
   {
-    id: "trae-framework",
-    name: "TRAE Framework",
-    description: "AI-powered design framework for building beautiful UIs with natural language.",
-    descriptionZh: "使用自然语言构建精美UI的AI驱动设计框架。",
-    category: "design",
-    tags: ["design", "ui", "framework", "open-source", "ai-design"],
-    difficulty: "intermediate",
-    url: "https://github.com/trae/trae",
-    rating: r(4.5),
-    pricing: "Free (Open Source)",
-    useCase: "TRAE Framework is an AI-powered design framework that generates beautiful UI components from natural language descriptions.",
-    icon: "\u{1F3A8}",
-    company: "TRAE",
-    companyZh: "TRAE",
-    founded: "2025",
-    headquarters: "Open Source",
-descriptionLong: "TRAE Framework is an AI-powered design framework helping developers build beautiful UIs using natural language. Combines intelligent design principles with practical tools, generating consistent aesthetically pleasing UI components from simple descriptions. Open-source, making professional-looking interfaces accessible to everyone.",
-descriptionLongZh: "TRAE Framework 是 AI 设计框架，用自然语言构建美观 UI。开源，生成一致的 UI 组件。",
-    advantages: [
-      "AI-powered UI generation from natural language",
-      "Open source with full customization freedom",
-      "Consistent, aesthetically pleasing design system",
-      "Rapid prototyping for frontend projects"
-    ],
-    advantagesZh: [
-      "通过自然语言实现AI驱动UI生成",
-      "开源且完全可自定义",
-      "一致美观的设计系统",
-      "前端项目的快速原型开发"
-    ],
-    useCases: [
-      "Rapid UI prototyping from text descriptions",
-      "Building responsive frontend components with AI",
-      "Creating consistent design systems and libraries",
-      "Accelerating web application development workflow"
-    ],
-    useCasesZh: [
-      "从文字描述快速进行UI原型设计",
-      "用AI构建响应式前端组件",
-      "创建一致的设计系统和组件库",
-      "加速Web应用开发工作流"
-    ],
-    targetAudience: "Frontend developers and designers who want AI-powered tools for rapid UI generation and prototyping.",
-    targetAudienceZh: "需要AI驱动的快速UI生成和原型工具的前端开发者和设计师。",
-    pricingTiers: [
-      {
-        tier: "Free (Open Source)",
-        tierZh: "免费版（开源）",
-        price: "$0",
-        features: ["All features", "Full source code", "Community support"],
-        featuresZh: ["全部功能", "完整源代码", "社区支持"]
-      }
-    ],
-    extensions: [
-      {
-        name: "GitHub Repository",
-        description: "Source code and documentation",
-        descriptionZh: "源代码和文档",
-        url: "https://github.com/trae/trae"
-      }
-    ],
-    skills: ["UI design", "frontend development", "prototyping", "AI design", "open source"],
-    pros: ["Open source and free", "AI-powered generation", "Consistent design output", "Fast prototyping"],
-    prosZh: ["开源免费", "AI驱动生成", "一致的设计输出", "快速原型开发"],
-    cons: ["Relatively new project", "Limited community size", "Requires frontend knowledge"],
-    consZh: ["相对较新的项目", "社区规模有限", "需要前端知识"],
-    scene: "design-video",
-  },
-
-  {
     id: "design-md",
     name: "DESIGN.md",
     description: "Specification format for defining AI design aesthetics and visual direction.",
@@ -14701,7 +14165,7 @@ descriptionLongZh: "DESIGN.md 是定义 AI 设计美学的规范格式。用 mar
     category: "coding",
     tags: ["ai-coding", "tool-management", "claude-code", "cursor", "codex"],
     difficulty: "beginner",
-    url: "https://github.com/cc-switch/cc-switch",
+    url: "https://github.com/farion1231/cc-switch",
     rating: r(4.4),
     pricing: "Free (Open Source)",
     useCase: "CC Switch is a cross-platform tool for managing multiple AI coding tools from a single interface.",
@@ -14752,7 +14216,7 @@ descriptionLongZh: "DESIGN.md 是定义 AI 设计美学的规范格式。用 mar
         name: "GitHub Repository",
         description: "Source code and documentation",
         descriptionZh: "源代码和文档",
-        url: "https://github.com/cc-switch/cc-switch"
+        url: "https://github.com/farion1231/cc-switch"
       }
     ],
     skills: ["tool management", "AI coding", "workflow optimization", "developer tools"],
@@ -14760,76 +14224,6 @@ descriptionLongZh: "DESIGN.md 是定义 AI 设计美学的规范格式。用 mar
     prosZh: ["简化多工具管理", "开源", "易于使用", "跨平台"],
     cons: ["New project with small community", "Dependent on external tools", "Limited customization"],
     consZh: ["新项目社区较小", "依赖外部工具", "定制有限"],
-    scene: "development",
-  },
-
-  {
-    id: "vibecoding",
-    name: "Vibecoding",
-    description: "110K-star open-source tool for building software by talking to AI through voice and conversation.",
-    descriptionZh: "11万星标开源工具，通过语音和对话与AI交流来构建软件。",
-    category: "coding",
-    tags: ["voice-coding", "ai-coding", "open-source", "conversation-driven", "development"],
-    difficulty: "beginner",
-    url: "https://github.com/vibecoding/vibecoding",
-    rating: r(4.8),
-    pricing: "Free (Open Source)",
-    useCase: "Vibecoding is an open-source platform that lets you build software by talking to AI through voice and conversation-driven development.",
-    icon: "\u{1F399}",
-    company: "Vibecoding",
-    companyZh: "Vibecoding",
-    founded: "2024",
-    headquarters: "Open Source",
-    descriptionLong: "Vibe Coding is a term popularized by Andrej Karpathy that describes a new paradigm in software development where developers describe what they want in natural language and let AI coding assistants generate, modify, and debug the code. Instead of writing code line by line, the developer provides high-level descriptions and the AI handles the implementation across HTML, CSS, JavaScript, database queries, and API calls. The developer role shifts from writing code to reviewing, providing feedback, guiding the AI through iterations, and making architectural decisions. Vibe Coding represents a fundamental shift from being the primary creator to being a director who guides AI executors. It emphasizes speed and iteration: you can try different approaches quickly, ask the AI to rewrite sections with different patterns, and explore architectural alternatives without manual implementation cost. For experienced developers, Vibe Coding dramatically accelerates prototyping and reduces boilerplate writing. For beginners, it lowers the barrier to creating functional applications by focusing on ideas rather than syntax. Tools like Cursor, Copilot, Claude Code, Bolt.new, and Lovable are designed for Vibe Coding workflows. While Vibe Coding is a methodology rather than a specific tool, understanding this paradigm helps developers get the most out of AI coding assistants by shifting focus from how to code it to what to build. The approach works best for web applications, scripts, and prototypes where speed matters more than absolute code quality.\"vibe\" or direction rather than the technical details. Instead of writing code line by line, the developer provides high-level descriptions: \"create a responsive dashboard with dark mode, real-time data updates, and three chart types\", and the AI handles the implementation across HTML, CSS, JavaScript, database queries, and API calls. The developer's role shifts from writing code to reviewing, providing feedback, guiding the AI through iterations, and making architectural decisions. Vibe Coding represents a fundamental shift in the developer's relationship with code — from being the primary creator to being a director who guides AI executors. It emphasizes speed and iteration: you can try different approaches quickly, ask the AI to rewrite sections with different patterns, and explore architectural alternatives without the cost of manual implementation. For experienced developers, Vibe Coding dramatically accelerates prototyping and reduces boilerplate writing. For beginners, it lowers the barrier to creating functional applications by focusing on ideas rather than syntax. Tools like Cursor, Copilot, Bolt.new, and Lovable are designed for Vibe Coding workflows. While Vibe Coding isn't a tool itself, it represents the methodology that drives the current generation of AI-first development tools — understanding this paradigm helps developers get the most out of AI coding assistants by shifting their focus from \"how to code it\" to \"what to build.\"",
-    descriptionLongZh: "Vibe Coding 是由 Andrej Karpathy 推广的一个术语，描述了一种新的软件开发范式：开发者用自然语言描述他们想要的内容，让 AI 编码助手生成、修改和调试代码。开发者从逐行编写代码转变为提供高层次描述，AI 处理 HTML、CSS、JavaScript、数据库查询和 API 调用的实现。开发者的角色从代码的主要创建者转变为指导 AI 执行者的导演。Vibe Coding 强调速度和迭代：你可以快速尝试不同方法，探索架构替代方案而无需手动实现成本。对于经验丰富的开发者来说，Vibe Coding 大大加速了原型设计。对于初学者来说，通过关注创意而非语法来降低创建功能应用的门槛。Cursor、Copilot、Claude Code、Bolt.new 和 Lovable 等工具都是为 Vibe Coding 工作流设计的。理解这种范式有助于开发者通过将焦点从如何编码转移到构建什么来最大限度地利用 AI 编码助手。\"氛围\"或方向而非技术细节。开发者从逐行编写代码转变为提供高层次描述。开发者的角色从代码的主要创建者转变为指导 AI 执行者的导演。Vibe Coding 强调速度和迭代：你可以快速尝试不同方法，要求 AI 用不同模式重写部分内容，探索架构替代方案而无需手动实现的成本。对于经验丰富的开发者来说，Vibe Coding 大大加速了原型设计并减少了样板代码编写。对于初学者来说，通过关注创意而非语法来降低创建功能应用的门槛。虽然 Vibe Coding 本身不是工具，但它代表了驱动当前一代 AI 优先开发工具的方法论——理解这种范式有助于开发者通过将焦点从\"如何编码\"转移到\"构建什么\"来最大限度地利用 AI 编码助手。",
-    advantages: [
-      "Conversation-driven software development",
-      "110K+ GitHub stars with active community",
-      "Voice input support for hands-free coding",
-      "Multi-agent architecture for complex tasks"
-    ],
-    advantagesZh: [
-      "对话驱动的软件开发方式",
-      "11万+GitHub星标的活跃社区",
-      "语音输入支持免提编程",
-      "多代理架构处理复杂任务"
-    ],
-    useCases: [
-      "Building full applications through conversation",
-      "Voice-driven code generation and debugging",
-      "Rapid prototyping with natural language",
-      "Learning programming through AI pair programming"
-    ],
-    useCasesZh: [
-      "通过对话构建完整应用",
-      "语音驱动的代码生成和调试",
-      "使用自然语言快速原型开发",
-      "通过AI结对编程学习编程"
-    ],
-    targetAudience: "Developers and non-programmers who want to build software through natural conversation and voice commands.",
-    targetAudienceZh: "希望通过自然对话和语音指令构建软件的开发者和非编程人员。",
-    pricingTiers: [
-      {
-        tier: "Free (Open Source)",
-        tierZh: "免费版（开源）",
-        price: "$0",
-        features: ["All features", "Voice support", "Multi-agent system", "Community access"],
-        featuresZh: ["全部功能", "语音支持", "多代理系统", "社区访问"]
-      }
-    ],
-    extensions: [
-      {
-        name: "GitHub Repository",
-        description: "Source code and documentation",
-        descriptionZh: "源代码和文档",
-        url: "https://github.com/vibecoding/vibecoding"
-      }
-    ],
-    skills: ["voice coding", "conversational AI", "software development", "AI pair programming", "rapid prototyping"],
-    pros: ["Conversation-driven workflow", "Large community", "Voice support", "Beginner friendly"],
-    prosZh: ["对话驱动工作流", "大规模社区", "语音支持", "新手友好"],
-    cons: ["Voice recognition limitations", "Complex projects need refinement", "Newer approach with learning curve"],
-    consZh: ["语音识别限制", "复杂项目需要完善", "较新的方法有学习曲线"],
     scene: "development",
   },
 
@@ -15069,110 +14463,7 @@ descriptionLongZh: "Claude Design 是 Anthropic 的 AI 演示和设计工具，�
     scene: "development",
   },
 
-  {
-    id: "skillclaw",
-    name: "SkillClaw",
-    description: "An open-source framework enabling AI agents to autonomously discover, learn, and master new skills through self-directed practice.",
-    descriptionZh: "一个开源框架，让AI代理能够通过自主实践来自动发现、学习和掌握新技能。",
-    category: "coding",
-    tags: ["skillclaw", "self-evolving", "ai-agents", "open-source", "skills", "autonomous-learning", "github"],
-    difficulty: "intermediate",
-    url: "https://github.com/skillclaw/skillclaw",
-    rating: 4.3,
-    pricing: "Free (Open Source)",
-    useCase: "SkillClaw enables AI agents to autonomously discover skill gaps, learn new capabilities, and integrate them into their permanent skill repertoire.",
-    icon: "\u{1F9BE}",
-    company: "Community",
-    companyZh: "社区",
-    founded: "2025",
-    headquarters: "Open Source",
-    descriptionLong: "SkillClaw is an open-source framework that fundamentally rethinks how AI agents acquire capabilities. Instead of relying on pre-programmed skills or manual configuration, SkillClaw enables AI agents to autonomously discover, learn, and master new skills through self-directed practice and feedback. It operates on a three-stage cycle: Discovery (identifying skill gaps by monitoring tasks and errors), Learning (researching skills through documentation analysis and practice exercises), and Mastery (integrating skills into permanent capability sets with performance feedback). SkillClaw supports community skill sharing where agents can publish learned skills to repositories and download skills from other agents, creating a network effect. It works with multiple AI agent platforms including Claude Code, OpenClaw, and Hermes Agent, making it a universal skill layer. For overseas developers managing diverse automation needs, SkillClaw agents autonomously acquire skills for content localization, compliance monitoring, pricing analysis, and more without manual programming.",
-    descriptionLongZh: "SkillClaw 是一个开源框架，从根本上重新思考AI代理获取能力的方式。与依赖预编程技能或手动配置不同，SkillClaw 让AI代理通过自主实践和反馈来自动发现、学习和掌握新技能。它运行在三阶段循环中：发现、学习和掌握。SkillClaw 支持社区技能共享，与多种AI代理平台兼容，对于管理多样化自动化需求的海外开发者来说是强大的自主技能学习工具。",
-    advantages: [
-      "Autonomous skill discovery without manual programming",
-      "Self-directed practice with feedback loops",
-      "Community skill sharing across agents",
-      "Cross-platform integration with major AI agents"
-    ],
-    advantagesZh: [
-      "无需手动编程的自主技能发现",
-      "带反馈循环的自主练习",
-      "跨代理的社区技能共享",
-      "与主流AI代理的跨平台集成"
-    ],
-    useCases: [
-      "Automating overseas business operations across time zones",
-      "Building self-improving AI development assistants",
-      "Creating adaptive e-commerce automation systems",
-      "Developing autonomous compliance monitoring agents"
-    ],
-    useCasesZh: [
-      "跨时区的海外业务运营自动化",
-      "构建自我改进的AI开发助手",
-      "创建自适应电商自动化系统",
-      "开发自主合规监控代理"
-    ],
-    targetAudience: "AI developers, overseas entrepreneurs, and engineering teams who want self-improving AI agents.",
-    targetAudienceZh: "希望拥有自我改进AI代理的AI开发者、海外创业者和工程团队。",
-    pricingTiers: [
-      {
-        tier: "Free (Open Source)",
-        tierZh: "免费版（开源）",
-        price: "$0",
-        features: ["Core framework", "Three-stage learning cycle", "Community repositories", "CLI tools"],
-        featuresZh: ["核心框架", "三阶段学习循环", "社区仓库", "CLI工具"]
-      }
-    ],
-    extensions: [
-      {
-        name: "SkillClaw Community",
-        description: "Community skill repository and sharing platform",
-        descriptionZh: "社区技能仓库和共享平台",
-        url: "https://github.com/skillclaw/skillclaw"
-      }
-    ],
-    skills: ["ai-agent", "skill-automation", "self-learning", "autonomous-agents", "open-source-framework"],
-    pros: ["Autonomous skill acquisition", "Community ecosystem", "Cross-platform support", "Active open-source development", "Self-improving agents"],
-    prosZh: ["自主技能获取", "社区生态系统", "跨平台支持", "活跃开源开发", "自我改进代理"],
-    cons: ["Early stage project", "Limited documentation", "Requires technical expertise", "Smaller community than established tools"],
-    consZh: ["早期项目", "文档有限", "需要技术水平", "社区规模较小"],
-    scene: "development",
-  },
 
-
-  {
-    id: "gbrain",
-    name: "Gbrain",
-    nameZh: "Gbrain",
-    category: "coding",
-    tags: ["gbrain", "ai-memory", "open-source", "typescript", "agent-memory"],
-    difficulty: "intermediate",
-    url: "https://github.com/gbrain-ai/gbrain",
-    rating: 4.3,
-    pricing: "Free (MIT License)",
-    useCase: "Gbrain provides long-term memory for AI agents, enabling them to remember people, companies, meetings, conversations, and ongoing tasks.",
-    icon: "🧠",
-    company: "Community",
-    companyZh: "社区",
-    founded: "2025",
-    headquarters: "Open Source",
-    descriptionLong: "Gbrain is designed to equip running AI Agents with a 'long-term brain'. It helps Agents remember people, companies, meetings, conversations, and to-dos, while also tracking the Agent's ongoing tasks and operational status. Built with TypeScript under the MIT license with around 13k stars on GitHub, it distinguishes between persistent world knowledge and temporary Agent work status. Gbrain integrates deeply with the OpenClaw/Hermes Agent ecosystem, making it ideal for long-running Agents that need to maintain context across multiple interactions.",
-    descriptionLongZh: "Gbrain 旨在为运行的AI代理提供'长期大脑'，帮助代理记住人员、公司、会议、对话和待办事项，同时追踪代理的进行中任务和运行状态。使用TypeScript构建，MIT许可，GitHub约13k星标。",
-    advantages: ["Persistent long-term memory for AI agents", "Distinguishes world knowledge from agent status", "Deep OpenClaw/Hermes integration", "Active open-source development"],
-    advantagesZh: ["AI代理的持久长期记忆", "区分世界知识和代理状态", "深度OpenClaw/Hermes集成", "活跃的开源开发"],
-    useCases: ["Customer service bots remembering past conversations", "Task tracking across agent sessions", "Client relationship management in AI workflows", "Context maintenance for long-running agents"],
-    useCasesZh: ["客服机器人记住历史对话", "跨代理会话的任务追踪", "AI工作流中的客户关系管理", "长运行代理的上下文维护"],
-    targetAudience: "AI developers building persistent, context-aware AI agents using OpenClaw/Hermes ecosystem.",
-    targetAudienceZh: "使用OpenClaw/Hermes生态构建持久上下文感知AI代理的AI开发者。",
-    pricingTiers: [{ tier: "Free (Open Source)", tierZh: "免费版（开源）", price: "$0", features: ["MIT license", "Full TypeScript source", "OpenClaw/Hermes integration", "Memory persistence"], featuresZh: ["MIT许可", "完整TypeScript源码", "OpenClaw/Hermes集成", "记忆持久化"] }],
-    extensions: [],
-    skills: ["ai-agent", "memory-management", "context-persistence", "open-source"],
-    pros: ["Open source with MIT license", "Purpose-built for agent memory", "Integrates with popular agent frameworks", "Active community (~13k stars)"],
-    prosZh: ["MIT许可开源", "专为代理记忆设计", "与主流代理框架集成", "活跃社区（约13k星标）"],
-    cons: ["Tied to OpenClaw/Hermes ecosystem", "Setup can be complex", "Documentation may be limited", "Relatively new project"],
-    consZh: ["与OpenClaw/Hermes生态绑定", "设置可能较复杂", "文档可能有限", "相对较新的项目"],
-    scene: "development",
-  },
   {
     id: "graphrag",
     name: "Microsoft GraphRAG",
@@ -15238,39 +14529,6 @@ descriptionLongZh: "Claude Design 是 Anthropic 的 AI 演示和设计工具，�
     cons: ["Currently Python-only", "Requires initial indexing", "Best for medium to large repos", "Still maturing"],
     consZh: ["目前仅Python", "需要初始索引", "最适合中大型仓库", "仍在完善"],
     scene: "development",
-  },
-  {
-    id: "llm-wiki",
-    name: "Karpathy's LLM Wiki",
-    nameZh: "Karpathy的LLM Wiki",
-    category: "productivity",
-    tags: ["llm-wiki", "knowledge-base", "karpathy", "markdown", "personal-knowledge"],
-    difficulty: "beginner",
-    url: "https://github.com/karpathy/llm-wiki",
-    rating: 4.4,
-    pricing: "Free (Design Pattern)",
-    useCase: "A design pattern for building a personal knowledge base using markdown files and git, updated by LLMs.",
-    icon: "📝",
-    company: "Andrej Karpathy",
-    companyZh: "Andrej Karpathy",
-    founded: "2025",
-    headquarters: "Open Source",
-    descriptionLong: "LLM Wiki is a design pattern popularized by Andrej Karpathy for building a personal knowledge base using markdown files and git. Instead of a vector database, knowledge is stored in a git-managed markdown folder. When new information is added, an LLM updates the relevant wiki pages, consolidating knowledge over time. Lightweight, no databases or external services required.",
-    descriptionLongZh: "LLM Wiki 是由Andrej Karpathy推广的设计模式，使用markdown文件和git构建个人知识库。轻量级，无需数据库或外部服务。",
-    advantages: ["Zero infrastructure required", "Version controlled with git", "Simple markdown format", "LLM-powered updates"],
-    advantagesZh: ["零基础设施", "git版本控制", "简单markdown格式", "LLM驱动更新"],
-    useCases: ["Personal knowledge management", "Research notes", "Project documentation", "Learning notes"],
-    useCasesZh: ["个人知识管理", "研究笔记", "项目文档", "学习笔记"],
-    targetAudience: "Researchers and knowledge workers wanting a simple version-controlled knowledge base.",
-    targetAudienceZh: "想要简单版本控制知识库的研究人员和知识工作者。",
-    pricingTiers: [{ tier: "Free", tierZh: "免费", price: "$0", features: ["Design pattern", "Markdown + git", "LLM integration optional", "No hosting needed"], featuresZh: ["设计模式", "Markdown + git", "LLM集成可选", "无需托管"] }],
-    extensions: [],
-    skills: ["knowledge-management", "personal-knowledge-base", "markdown", "note-taking"],
-    pros: ["Dead simple concept", "No vendor lock-in", "Fully under your control", "Git-based versioning"],
-    prosZh: ["概念极简", "无供应商锁定", "完全自主控制", "git版本管理"],
-    cons: ["Manual setup effort", "Not for large-scale knowledge", "Limited search", "Requires LLM for auto-updates"],
-    consZh: ["手动设置", "不适合大规模知识", "搜索有限", "需要LLM实现自动更新"],
-    scene: "free-open-source",
   },
   {
     id: "lightrag",
@@ -15406,12 +14664,12 @@ descriptionLongZh: "Claude Design 是 Anthropic 的 AI 演示和设计工具，�
   },
   {
     id: "camoufox",
-    name: "Camoufox",
+    name: "Camoucat",
     nameZh: "Camoufox",
     category: "productivity",
     tags: ["camoufox", "anti-detection", "browser-fingerprinting", "stealth", "firefox"],
     difficulty: "advanced",
-    url: "https://github.com/camoufox/camoufox",
+    url: "https://github.com/daijro/camoucat",
     rating: 4.1,
     pricing: "Free (Open Source)",
     useCase: "C++ level browser fingerprint modification using a custom Firefox build for undetectable browsing.",
@@ -15477,7 +14735,7 @@ descriptionLongZh: "Claude Design 是 Anthropic 的 AI 演示和设计工具，�
     category: "productivity",
     tags: ["stagehand", "ai-native", "browser-automation", "cdp"],
     difficulty: "intermediate",
-    url: "https://github.com/stagehand-ai/stagehand",
+    url: "https://github.com/browserbase/stagehand",
     rating: 4.3,
     pricing: "Free (Open Source)",
     useCase: "AI-native browser automation framework with natural language control and self-healing selectors.",

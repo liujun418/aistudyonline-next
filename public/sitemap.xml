@@ -2719,15 +2719,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/en/tools/tome</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/tome"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/tome"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/tome"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/en/tools/llamaindex</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/llamaindex"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/llamaindex"/>
@@ -3619,15 +3610,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/en/tools/seventh-sense</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/seventh-sense"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/seventh-sense"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/seventh-sense"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/en/tools/drift</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/drift"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/drift"/>
@@ -4114,33 +4096,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/en/tools/prompt-optimizer</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/prompt-optimizer"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/prompt-optimizer"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/prompt-optimizer"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/en/tools/openagents</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/openagents"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/openagents"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/openagents"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/en/tools/ruflo</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/ruflo"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/ruflo"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/ruflo"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/en/tools/letta</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/letta"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/letta"/>
@@ -4285,15 +4240,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/en/tools/codegraph</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/codegraph"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/codegraph"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/codegraph"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/en/tools/presenton</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/presenton"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/presenton"/>
@@ -4330,15 +4276,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/en/tools/trae-framework</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/trae-framework"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/trae-framework"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/trae-framework"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/en/tools/design-md</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/design-md"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/design-md"/>
@@ -4352,15 +4289,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/cc-switch"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/cc-switch"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/cc-switch"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/en/tools/vibecoding</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/vibecoding"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/vibecoding"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/vibecoding"/>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
@@ -4393,24 +4321,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/en/tools/skillclaw</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/skillclaw"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/skillclaw"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/skillclaw"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/en/tools/gbrain</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/gbrain"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/gbrain"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/gbrain"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/en/tools/graphrag</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/graphrag"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/graphrag"/>
@@ -4424,15 +4334,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/graphify"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/graphify"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/graphify"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/en/tools/llm-wiki</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/llm-wiki"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/llm-wiki"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/llm-wiki"/>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
@@ -8074,15 +7975,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/zh/tools/tome</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/tome"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/tome"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/tome"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/zh/tools/llamaindex</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/llamaindex"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/llamaindex"/>
@@ -8974,15 +8866,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/zh/tools/seventh-sense</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/seventh-sense"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/seventh-sense"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/seventh-sense"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/zh/tools/drift</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/drift"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/drift"/>
@@ -9469,33 +9352,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/zh/tools/prompt-optimizer</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/prompt-optimizer"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/prompt-optimizer"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/prompt-optimizer"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/zh/tools/openagents</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/openagents"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/openagents"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/openagents"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/zh/tools/ruflo</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/ruflo"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/ruflo"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/ruflo"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/zh/tools/letta</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/letta"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/letta"/>
@@ -9640,15 +9496,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/zh/tools/codegraph</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/codegraph"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/codegraph"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/codegraph"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/zh/tools/presenton</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/presenton"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/presenton"/>
@@ -9685,15 +9532,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/zh/tools/trae-framework</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/trae-framework"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/trae-framework"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/trae-framework"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/zh/tools/design-md</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/design-md"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/design-md"/>
@@ -9707,15 +9545,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/cc-switch"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/cc-switch"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/cc-switch"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/zh/tools/vibecoding</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/vibecoding"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/vibecoding"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/vibecoding"/>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
@@ -9748,24 +9577,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://aistudyonline.club/zh/tools/skillclaw</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/skillclaw"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/skillclaw"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/skillclaw"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/zh/tools/gbrain</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/gbrain"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/gbrain"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/gbrain"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://aistudyonline.club/zh/tools/graphrag</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/graphrag"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/graphrag"/>
@@ -9779,15 +9590,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/graphify"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/graphify"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/graphify"/>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://aistudyonline.club/zh/tools/llm-wiki</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aistudyonline.club/en/tools/llm-wiki"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://aistudyonline.club/zh/tools/llm-wiki"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aistudyonline.club/en/tools/llm-wiki"/>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
