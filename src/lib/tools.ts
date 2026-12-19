@@ -17041,4 +17041,460 @@ export const tools: Tool[] = [..._tools1, ..._tools2,
     skills: ["Video editing", "Music composition", "Agent orchestration", "Storyboarding", "Scriptwriting"],
     scene: "video-creation",
   },
+  {
+    id: "granola",
+    name: "Granola",
+    description: "AI notepad for back-to-back meetings that turns rough scribbles into polished notes, transcripts, and action items.",
+    descriptionZh: "为连续会议设计的AI记事本，把随手速记自动整理成完整笔记、转录稿和待办事项。",
+    category: "productivity",
+    tags: ["meeting-notes", "transcription", "action-items", "ai-notepad"],
+    difficulty: "beginner",
+    url: "https://www.granola.ai",
+    rating: r(4.6),
+    pricing: "Free / $14/mo Pro",
+    useCase: "Granola listens to your meeting audio and enhances your rough handwritten notes with a full transcript, key decisions, and follow-up tasks.",
+    icon: "\u{1F4DD}",
+    company: "Granola",
+    companyZh: "Granola",
+    founded: "2024",
+    headquarters: "Remote",
+    descriptionLong: "Granola positions itself as the AI notepad for people who run back-to-back meetings. Instead of recording the whole call and waiting for a summary, you jot rough notes while the meeting happens, and Granola listens to your computer audio in the background. When the meeting ends, it stitches your scribbles together with a transcript, pulls out key decisions, and generates action items with owners. It runs locally as a Mac app, does not require meeting links, and works across Zoom, Google Meet, Teams, and in-person conversations picked up by your mic. The free tier covers a few meetings per month; Pro at $14/mo unlocks unlimited transcript history and team sharing.",
+    descriptionLongZh: "Granola 是为连续开会的人设计的AI记事本。它不要求你录制整场会议再等摘要，而是在会议进行时你随手速记，它在后台监听电脑音频。会议结束后，它把你的速记和完整转录拼接起来，自动提炼关键决策，并生成带负责人的待办事项。它以Mac应用本地运行，不需要会议链接，支持Zoom、Google Meet、Teams以及通过麦克风收录的线下交谈。免费版每月可用几次，Pro版14美元/月解锁无限转录历史和团队共享。",
+    advantages: [
+      "Works with rough notes, not full recordings",
+      "No meeting link required — listens to system audio",
+      "Auto-generates action items with owners",
+      "Runs locally on macOS"
+    ],
+    advantagesZh: [
+      "配合随手速记，而非整场录音",
+      "无需会议链接——直接监听系统音频",
+      "自动生成带负责人的待办事项",
+      "在 macOS 本地运行"
+    ],
+    useCases: [
+      "Taking notes in back-to-back team meetings",
+      "Capturing client calls without typing everything",
+      "Turning rough scribbles into shareable meeting minutes",
+      "Pulling action items for project tracking"
+    ],
+    useCasesZh: [
+      "在连续团队会议中记笔记",
+      "客户电话无需逐字记录",
+      "把潦草速记变成可分享的会议纪要",
+      "提炼待办事项用于项目跟进"
+    ],
+    targetAudience: "Knowledge workers, founders, and product managers who attend several meetings a day.",
+    targetAudienceZh: "每天要开多场会议的知识工作者、创始人和产品经理。",
+    pricingTiers: [
+      {
+        tier: "Free",
+        tierZh: "免费版",
+        price: "$0",
+        features: ["Limited meetings per month", "Basic notes enhancement", "Transcript history (short)"],
+        featuresZh: ["每月有限次数", "基础笔记增强", "短期转录历史"],
+      },
+      {
+        tier: "Pro",
+        tierZh: "专业版",
+        price: "$14/mo",
+        features: ["Unlimited meetings", "Full transcript history", "Team sharing"],
+        featuresZh: ["无限会议", "完整转录历史", "团队共享"],
+      }
+    ],
+    extensions: [
+      {
+        name: "Granola Website",
+        description: "Official website",
+        descriptionZh: "官方网站",
+        url: "https://www.granola.ai",
+      }
+    ],
+    skills: ["Meeting notes", "Audio transcription", "Action item extraction", "Productivity"],
+    pros: ["Fast — enhances notes live", "No meeting link needed", "Local macOS app", "Free tier available"],
+    prosZh: ["实时增强笔记，速度快", "无需会议链接", "macOS 本地应用", "提供免费版"],
+    cons: ["macOS only", "Free tier is limited", "Transcript accuracy depends on audio quality"],
+    consZh: ["仅 macOS", "免费版额度有限", "转录准确率取决于音频质量"],
+    scene: "office-productivity",
+  },
+  {
+    id: "bugquill",
+    name: "BugQuill",
+    description: "Website feedback widget that collects bug reports with redacted screenshots and turns them into AI fix specs for coding agents.",
+    descriptionZh: "网站反馈组件，收集带打码截图的Bug报告，并自动生成可直接交给编程Agent的AI修复规格。",
+    category: "coding",
+    tags: ["feedback-widget", "bug-reporting", "ai-agent", "cursor", "saas"],
+    difficulty: "beginner",
+    url: "https://bugquill.com",
+    rating: r(4.4),
+    pricing: "Free / $15/mo Starter",
+    useCase: "Embed BugQuill on your SaaS site; users click to report a bug with an auto-captured, redacted screenshot, and the widget generates a structured fix spec for Cursor, Claude, or other coding agents.",
+    icon: "\u{1F41E}",
+    company: "BugQuill",
+    companyZh: "BugQuill",
+    founded: "2026",
+    headquarters: "Remote",
+    descriptionLong: "BugQuill is a feedback and bug-reporting widget for SaaS teams. Instead of users typing vague bug emails, they click the widget on your site, draw on the page to point at the problem, and BugQuill captures a screenshot with sensitive data redacted. It also grabs the browser console log, the current URL, and the user's environment, then feeds everything into an AI that produces a structured fix spec — the kind of ticket a coding agent like Cursor or Claude can actually act on. The result skips the back-and-forth of 'what browser were you on?' and gets a developer straight to a reproducible bug. Pricing starts at a free tier for small sites, with paid plans around $15-49/mo for higher volume and team seats.",
+    descriptionLongZh: "BugQuill 是面向SaaS团队的反馈与Bug报告组件。用户无需再写含糊的Bug邮件，而是在网站上点击组件、在页面上圈出问题，BugQuill会抓取一张敏感信息已打码的截图。它同时收集浏览器控制台日志、当前URL和用户环境，然后交给AI生成一份结构化的修复规格——也就是Cursor、Claude等编程Agent可以直接执行的工单。整个流程省去了'你用的是什么浏览器'这类反复沟通，让开发者直接拿到可复现的Bug。免费版适用于小站，付费版约15-49美元/月，提供更高额度和团队席位。",
+    advantages: [
+      "Auto-captures redacted screenshots and console logs",
+      "Generates fix specs coding agents can execute",
+      "One-click embed for SaaS sites",
+      "Sensitive data is redacted automatically"
+    ],
+    advantagesZh: [
+      "自动抓取打码截图和控制台日志",
+      "生成编程Agent可执行的修复规格",
+      "SaaS网站一键嵌入",
+      "敏感数据自动打码"
+    ],
+    useCases: [
+      "Collecting bug reports from SaaS users",
+      "Feeding reproducible tickets to Cursor or Claude",
+      "Replacing vague support emails with structured reports",
+      "Capturing console errors without asking users"
+    ],
+    useCasesZh: [
+      "收集SaaS用户的Bug报告",
+      "把可复现工单喂给Cursor或Claude",
+      "用结构化报告替代含糊的支持邮件",
+      "无需询问用户即可抓取控制台错误"
+    ],
+    targetAudience: "Indie hackers, SaaS founders, and dev teams who use AI coding agents and want cleaner bug reports.",
+    targetAudienceZh: "使用AI编程Agent、希望获得更清晰Bug报告的独立开发者、SaaS创始人和开发团队。",
+    pricingTiers: [
+      {
+        tier: "Free",
+        tierZh: "免费版",
+        price: "$0",
+        features: ["Basic widget", "Limited reports / month", "Screenshot capture"],
+        featuresZh: ["基础组件", "每月有限报告", "截图抓取"],
+      },
+      {
+        tier: "Starter",
+        tierZh: "入门版",
+        price: "$15/mo",
+        features: ["Higher report volume", "AI fix specs", "Console log capture"],
+        featuresZh: ["更高报告额度", "AI修复规格", "控制台日志抓取"],
+      }
+    ],
+    extensions: [
+      {
+        name: "BugQuill Website",
+        description: "Official website",
+        descriptionZh: "官方网站",
+        url: "https://bugquill.com",
+      }
+    ],
+    skills: ["Bug reporting", "Feedback widget", "AI agent integration", "Developer tooling"],
+    pros: ["Saves dev time on vague reports", "Redacts sensitive data automatically", "Works well with Cursor/Claude", "Fast to embed"],
+    prosZh: ["节省处理含糊报告的时间", "自动打码敏感数据", "与Cursor/Claude配合好", "嵌入快"],
+    cons: ["Newer product", "Free tier limited", "Best for web apps, not native desktop"],
+    consZh: ["产品较新", "免费版有限", "最适合Web应用而非原生桌面"],
+    scene: "development",
+  },
+  {
+    id: "flowpaste",
+    name: "FlowPaste",
+    description: "Chrome extension that pastes AI-generated HTML, Tailwind, React, and GSAP code into Webflow as native editable elements.",
+    descriptionZh: "Chrome扩展，把AI生成的HTML、Tailwind、React和GSAP代码以原生可编辑元素的形式粘贴进Webflow。",
+    category: "design",
+    tags: ["webflow", "chrome-extension", "html-to-webflow", "ai-design", "no-code"],
+    difficulty: "beginner",
+    url: "https://flowpaste.com",
+    rating: r(4.3),
+    pricing: "Free / ~$7.50/mo",
+    useCase: "When ChatGPT, Claude, or v0 hands you HTML/Tailwind code, FlowPaste pastes it into Webflow as real native elements, classes, and interactions — not a raw embed.",
+    icon: "\u{1F4CB}",
+    company: "FlowPaste",
+    companyZh: "FlowPaste",
+    founded: "2026",
+    headquarters: "Remote",
+    descriptionLong: "FlowPaste is a Chrome extension built for designers who get markup out of ChatGPT, Claude, or v0 but then lose hours trying to recreate it inside Webflow. Normally you'd paste AI HTML as an embed block and not be able to edit it. FlowPaste converts the markup into native Webflow elements — headings, divs, classes, and even GSAP scroll and mouse interactions — so you can tweak text, swap images, and reposition blocks the way Webflow was meant to work. It handles Tailwind utility classes by mapping them to Webflow styles, and it can also copy a Webflow section back out. Pricing starts at a free tier for light use, with paid plans around $7.50-14.99/mo.",
+    descriptionLongZh: "FlowPaste 是一款Chrome扩展，面向那些从ChatGPT、Claude或v0拿到代码、却要花几小时在Webflow里重建的设计师。通常你把AI的HTML贴成嵌入块后就无法再编辑。FlowPaste把这些标记转换成Webflow原生元素——标题、容器、类，甚至GSAP滚动和鼠标交互——让你可以像Webflow本来的用法那样改文字、换图、调位置。它能把Tailwind工具类映射成Webflow样式，也能把Webflow区块反向导出。轻度使用免费，付费版约7.50-14.99美元/月。",
+    advantages: [
+      "Pastes AI HTML as native Webflow elements, not embeds",
+      "Maps Tailwind classes to Webflow styles",
+      "Supports GSAP interactions",
+      "Free tier available"
+    ],
+    advantagesZh: [
+      "把AI HTML粘贴为Webflow原生元素，而非嵌入块",
+      "把Tailwind类映射为Webflow样式",
+      "支持GSAP交互",
+      "提供免费版"
+    ],
+    useCases: [
+      "Moving ChatGPT/Claude/v0 code into Webflow",
+      "Designers who want editable AI layouts",
+      "Prototyping landing pages faster in Webflow",
+      "Reusing Webflow sections outside the builder"
+    ],
+    useCasesZh: [
+      "把ChatGPT/Claude/v0代码搬进Webflow",
+      "希望AI生成的布局可编辑的设计师",
+      "在Webflow中更快地原型化落地页",
+      "在Webflow编辑器之外复用区块"
+    ],
+    targetAudience: "Webflow designers and AI-assisted builders who receive markup from chat models.",
+    targetAudienceZh: "从聊天模型接收代码的Webflow设计师和AI辅助建站者。",
+    pricingTiers: [
+      {
+        tier: "Free",
+        tierZh: "免费版",
+        price: "$0",
+        features: ["Paste limit / month", "Native element conversion", "Webflow editor"],
+        featuresZh: ["每月粘贴次数限制", "原生元素转换", "Webflow编辑器"],
+      },
+      {
+        tier: "Pro",
+        tierZh: "专业版",
+        price: "$7.50/mo",
+        features: ["Higher paste volume", "Tailwind mapping", "GSAP interactions"],
+        featuresZh: ["更高粘贴额度", "Tailwind映射", "GSAP交互"],
+      }
+    ],
+    extensions: [
+      {
+        name: "FlowPaste Website",
+        description: "Official website",
+        descriptionZh: "官方网站",
+        url: "https://flowpaste.com",
+      }
+    ],
+    skills: ["Webflow", "HTML conversion", "AI-assisted design", "Chrome extension"],
+    pros: ["Turns AI code into editable Webflow", "Saves rebuild time", "Free tier", "Maps Tailwind automatically"],
+    prosZh: ["把AI代码变成可编辑Webflow", "省去重建时间", "免费版", "自动映射Tailwind"],
+    cons: ["Chrome-only", "Webflow-specific", "Newer product with limited docs"],
+    consZh: ["仅限Chrome", "仅适用于Webflow", "产品较新、文档有限"],
+    scene: "design-video",
+  },
+  {
+    id: "fifthdraft",
+    name: "FifthDraft",
+    description: "AI brainstorming tool that turns voice memos into structured project briefs, mind maps, and action plans.",
+    descriptionZh: "AI头脑风暴工具，把语音备忘录变成结构化的项目简报、思维导图和行动计划。",
+    category: "productivity",
+    tags: ["voice-memo", "brainstorming", "project-brief", "mind-map", "idea"],
+    difficulty: "beginner",
+    url: "https://fifthdraft.ai",
+    rating: r(4.3),
+    pricing: "Free (5 sessions) / $15/mo",
+    useCase: "Speak your half-formed idea into FifthDraft; it transcribes and reshapes it into a project brief, a mind map, research questions, and a concrete action plan.",
+    icon: "\u{1F4A1}",
+    company: "FifthDraft",
+    companyZh: "FifthDraft",
+    founded: "2026",
+    headquarters: "Remote",
+    descriptionLong: "FifthDraft is an AI brainstorming tool built for people who think out loud. Instead of opening a blank doc, you record a voice memo rambling through a half-baked idea, and FifthDraft transcribes it, then reshapes the mess into a structured project brief, a visual mind map, a list of research questions, and a concrete action plan. It positions itself as the fifth draft you reach for — the one that turns a tangent into something you can actually start. The free tier includes five Idea Studio sessions with no credit card; paid plans run around $15/mo or $149-299/year for unlimited sessions and exports.",
+    descriptionLongZh: "FifthDraft 是为出声思考的人打造的AI头脑风暴工具。你不用打开空白文档，而是录一段语音，随口把一个还不成熟的想法讲出来，FifthDraft会转录并把这团乱麻整理成结构化的项目简报、可视化思维导图、研究问题清单和具体的行动计划。它把自己定位为你会用到的第五稿——把一段杂念变成真正可以开工的东西。免费版提供5次Idea Studio会话，无需信用卡；付费约15美元/月或149-299美元/年，解锁无限会话和导出。",
+    advantages: [
+      "Turns rambling voice memos into structured briefs",
+      "Generates mind maps and action plans",
+      "Free tier with no credit card",
+      "Designed for idea starters, not final writing"
+    ],
+    advantagesZh: [
+      "把随口语音变成结构化简报",
+      "生成思维导图和行动计划",
+      "免费版无需信用卡",
+      "为灵感启动而非成稿写作设计"
+    ],
+    useCases: [
+      "Capturing and shaping half-formed business ideas",
+      "Brainstorming before a project kickoff",
+      "Turning driving-shower thoughts into next steps",
+      "Preparing research questions for a new project"
+    ],
+    useCasesZh: [
+      "捕捉并梳理不成熟的商业想法",
+      "项目启动前的头脑风暴",
+      "把开车/洗澡时的念头变成下一步",
+      "为新项目准备研究问题"
+    ],
+    targetAudience: "Founders, writers, and makers who think out loud and want a fast path from ramble to plan.",
+    targetAudienceZh: "出声思考、希望快速从杂念走向计划的创始人、写作者和创作者。",
+    pricingTiers: [
+      {
+        tier: "Free",
+        tierZh: "免费版",
+        price: "$0",
+        features: ["5 Idea Studio sessions", "Transcription", "Brief + mind map"],
+        featuresZh: ["5次会话", "语音转录", "简报+思维导图"],
+      },
+      {
+        tier: "Pro",
+        tierZh: "专业版",
+        price: "$15/mo",
+        features: ["Unlimited sessions", "Action plans", "Exports"],
+        featuresZh: ["无限会话", "行动计划", "导出"],
+      }
+    ],
+    extensions: [
+      {
+        name: "FifthDraft Website",
+        description: "Official website",
+        descriptionZh: "官方网站",
+        url: "https://fifthdraft.ai",
+      }
+    ],
+    skills: ["Brainstorming", "Voice transcription", "Mind mapping", "Project planning"],
+    pros: ["Fast from voice to structured brief", "No blank-page paralysis", "Free tier", "Great for idea starters"],
+    prosZh: ["语音到结构化简报速度快", "避免空白页瘫痪", "免费版", "非常适合灵感启动"],
+    cons: ["Not for final drafting", "Voice quality matters", "Newer product"],
+    consZh: ["不用于最终成稿", "语音质量影响效果", "产品较新"],
+    scene: "office-productivity",
+  },
+  {
+    id: "magic-cursor",
+    name: "Magic Cursor",
+    description: "Shake your mouse in any desktop app to summon an AI assistant that answers questions or gets work done for you.",
+    descriptionZh: "在任何桌面应用中摇一下鼠标即可召唤AI助手，回答问题或直接替你完成操作。",
+    category: "productivity",
+    tags: ["desktop-ai", "mouse-shortcut", "universal-assistant", "productivity"],
+    difficulty: "beginner",
+    url: "https://magiccursor.in",
+    rating: r(4.2),
+    pricing: "Free / $9/mo",
+    useCase: "Shake your mouse and an AI panel appears over whatever app you're in — ask it to summarize, explain, rewrite, or act, without switching windows.",
+    icon: "\u{1F5B1}",
+    company: "Magic Cursor",
+    companyZh: "Magic Cursor",
+    founded: "2026",
+    headquarters: "Remote",
+    descriptionLong: "Magic Cursor is a desktop AI launcher that lives in your mouse. Instead of alt-tabbing to a chat window, you shake your mouse and an AI panel pops up over the current app. It can read what's on screen, answer questions, summarize, rewrite, or carry out actions you'd otherwise switch apps to do. The twist on pricing: if you already pay for Claude Code, Codex, Antigravity, or Hermes, Magic Cursor is free to use; the $9/mo plan only applies if you don't have any of those AI subscriptions. It's a universal, always-available assistant for people who bounce between email, docs, browsers, and design tools.",
+    descriptionLongZh: "Magic Cursor 是一个住在你鼠标里的桌面AI启动器。你不用切到聊天窗口，只要摇一下鼠标，AI面板就会在当前应用上方弹出。它能读取屏幕内容、回答问题、总结、改写，或执行那些本来要切窗口才能做的操作。定价的亮点是：如果你已经付费使用Claude Code、Codex、Antigravity或Hermes，Magic Cursor就免费；9美元/月只适用于没有任何AI订阅的人。它是为在邮件、文档、浏览器和设计工具之间来回切换的人准备的、随时可用的通用助手。",
+    advantages: [
+      "Shake-to-summon, no window switching",
+      "Reads your current screen",
+      "Free if you already use Claude Code / Codex",
+      "Works across every desktop app"
+    ],
+    advantagesZh: [
+      "摇一下即召唤，无需切窗口",
+      "可读取当前屏幕",
+      "已用Claude Code/Codex则免费",
+      "在所有桌面应用中可用"
+    ],
+    useCases: [
+      "Summarizing an email without opening a chat app",
+      "Rewriting text in any editor on the fly",
+      "Explaining code or UI you're looking at",
+      "Getting help while staying in your current tool"
+    ],
+    useCasesZh: [
+      "不打开聊天应用即可总结邮件",
+      "在任意编辑器中即时改写文字",
+      "解释正在看的代码或界面",
+      "留在当前工具里获得帮助"
+    ],
+    targetAudience: "Knowledge workers who switch apps constantly and already use coding AI tools.",
+    targetAudienceZh: "频繁切换应用、且已经使用编程AI工具的知识工作者。",
+    pricingTiers: [
+      {
+        tier: "Free",
+        tierZh: "免费版",
+        price: "$0",
+        features: ["Included with Claude Code / Codex / Antigravity / Hermes", "Shake-to-summon", "Screen context"],
+        featuresZh: ["随Claude Code/Codex/Antigravity/Hermes免费", "摇鼠召唤", "屏幕上下文"],
+      },
+      {
+        tier: "Pro",
+        tierZh: "专业版",
+        price: "$9/mo",
+        features: ["For users without other AI subscriptions", "Unlimited queries", "All actions"],
+        featuresZh: ["面向无其他AI订阅的用户", "无限查询", "全部操作"],
+      }
+    ],
+    extensions: [
+      {
+        name: "Magic Cursor Website",
+        description: "Official website",
+        descriptionZh: "官方网站",
+        url: "https://magiccursor.in",
+      }
+    ],
+    skills: ["Desktop automation", "Screen context", "Universal assistant", "Productivity shortcuts"],
+    pros: ["Fast shake-to-summon", "No window switching", "Free for existing AI users", "Cross-app"],
+    prosZh: ["摇鼠即出，速度快", "无需切窗口", "已有AI订阅者免费", "跨应用"],
+    cons: ["Novelty may wear off", "$9/mo if no other AI", "Desktop only"],
+    consZh: ["新鲜感可能消退", "无其他AI时9美元/月", "仅桌面端"],
+    scene: "office-productivity",
+  },
+  {
+    id: "openclips",
+    name: "OpenClips.AI",
+    description: "AI marketing studio with 164 models for launch-ready video ads, UGC, and product visuals in one credit wallet.",
+    descriptionZh: "AI营销工作室，164个模型集中在一个额度钱包里，用于可直接上线的视频广告、UGC和产品视觉。",
+    category: "video-generation",
+    tags: ["video-ads", "ugc", "marketing", "multi-model", "mcp", "product-visuals"],
+    difficulty: "intermediate",
+    url: "https://openclips.ai",
+    rating: r(4.3),
+    pricing: "Free credits / Paid from ~$8",
+    useCase: "Pick one of 164 video/image models to generate launch-ready ads, UGC-style clips, or product visuals, all billed in a single credit wallet; also runs as an MCP server inside Claude and ChatGPT.",
+    icon: "\u{1F3AC}",
+    company: "OpenClips.AI",
+    companyZh: "OpenClips.AI",
+    founded: "2026",
+    headquarters: "Remote",
+    descriptionLong: "OpenClips.AI is a multi-model AI marketing studio. Instead of juggling accounts across a dozen video and image tools, you get access to 164 models behind one credit wallet, aimed specifically at launch-ready output: video ads, UGC-style creator clips, and product visuals. You can either generate directly on the site or run OpenClips as an MCP server inside Claude or ChatGPT, so marketing prompts flow straight into video generation without copying files around. Pricing starts with free trial credits, with paid plans from around $8/mo scaling by credits. It targets indie founders, growth marketers, and agencies that need consistent ad creative without licensing multiple tools.",
+    descriptionLongZh: "OpenClips.AI 是一个多模型AI营销工作室。你不用在十几个视频和图片工具之间来回切账号，而是在一个额度钱包背后使用164个模型，专门面向可直接上线的产出：视频广告、UGC风格的创作者短片和产品视觉。你可以直接在网站上生成，也可以把OpenClips作为MCP服务器跑在Claude或ChatGPT里，让营销提示词直接流入视频生成，而不用来回拷贝文件。免费试用额度起步，付费约8美元/月起，按额度计费。它面向独立创始人、增长营销人员和需要稳定广告素材、又不想为多个工具付费的代理商。",
+    advantages: [
+      "164 models in one credit wallet",
+      "Built for launch-ready ads and UGC",
+      "Runs as MCP in Claude and ChatGPT",
+      "Free trial credits"
+    ],
+    advantagesZh: [
+      "一个额度钱包用164个模型",
+      "为可上线广告和UGC而设计",
+      "作为MCP跑在Claude和ChatGPT中",
+      "免费试用额度"
+    ],
+    useCases: [
+      "Generating video ads for product launches",
+      "Producing UGC-style creator clips",
+      "Creating product visuals and hero images",
+      "Running marketing prompts from Claude via MCP"
+    ],
+    useCasesZh: [
+      "为产品发布生成视频广告",
+      "制作UGC风格的创作者短片",
+      "创建产品视觉和主图",
+      "通过MCP在Claude中运行营销提示"
+    ],
+    targetAudience: "Indie founders, growth marketers, and agencies who need ad creative without licensing a dozen tools.",
+    targetAudienceZh: "需要广告素材、又不想为十几个工具付费的独立创始人、增长营销人员和代理商。",
+    pricingTiers: [
+      {
+        tier: "Free",
+        tierZh: "免费版",
+        price: "$0",
+        features: ["Free trial credits", "Access to models", "Basic exports"],
+        featuresZh: ["免费试用额度", "模型访问", "基础导出"],
+      },
+      {
+        tier: "Creator",
+        tierZh: "创作者版",
+        price: "from $8/mo",
+        features: ["Higher credit pool", "All 164 models", "MCP server access"],
+        featuresZh: ["更高额度池", "全部164个模型", "MCP服务器访问"],
+      }
+    ],
+    extensions: [
+      {
+        name: "OpenClips MCP",
+        description: "Run OpenClips as an MCP server inside Claude or ChatGPT",
+        descriptionZh: "在Claude或ChatGPT中作为MCP服务器运行OpenClips",
+        url: "https://openclips.ai",
+      }
+    ],
+    skills: ["Video ad generation", "UGC creation", "Multi-model studio", "MCP integration"],
+    pros: ["One wallet for many models", "MCP integration with Claude/ChatGPT", "Built for marketing output", "Free credits"],
+    prosZh: ["一个钱包用多模型", "与Claude/ChatGPT的MCP集成", "为营销产出而设计", "免费额度"],
+    cons: ["Credit-based pricing can add up", "Newer platform", "Intermediate learning curve"],
+    consZh: ["按额度计费可能累积", "平台较新", "学习曲线中等"],
+    scene: "marketing",
+  },
   ] as Tool[];
